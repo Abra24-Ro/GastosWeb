@@ -1,0 +1,24 @@
+@import "tailwindcss";
+
+/* ——— SWIPE LIST OVERRIDES ——— */
+
+/* Contenedor de acciones */
+.swipeable-list-item__leading-actions,
+.swipeable-list-item__trailing-actions {
+  @apply text-white text-base font-semibold uppercase tracking-wide;
+}
+
+/* Acción izquierda (Actualizar) */
+.swipeable-list-item__leading-actions {
+  @apply bg-emerald-500;
+}
+
+/* Acción derecha (Eliminar) */
+.swipeable-list-item__trailing-actions {
+  @apply bg-red-500;
+}
+
+/* Centrado del contenido del botón */
+.swipeable-list .swipe-action {
+  @apply flex items-center justify-center;
+}
